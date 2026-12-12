@@ -72,7 +72,7 @@ Zencargo is a digital freight forwarder and supply-chain visibility platform for
 
 Everything profiled for Zencargo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zencargo/](https://apis.io/providers/zencargo/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (8)
 
 - [Zencargo Bookings API](https://apis.io/apis/zencargo/zencargo-bookings-api/) — Query bookings by Zencargo reference and retrieve booking details: cargo, consignor/consignee, forwarder, incoterms, load type, mode of transport, bills of…
 - [Zencargo Shipment Visibility API](https://apis.io/apis/zencargo/zencargo-shipment-visibility-api/) — Track shipment progress through scheduled carriage legs, cargo journey details (estimated/actual collection and delivery), and voyage milestones (collected,…
@@ -81,6 +81,7 @@ Everything profiled for Zencargo is published on APIs.io rather than in this rep
 - [Zencargo Packing Lists API](https://apis.io/apis/zencargo/zencargo-packing-lists-api/) — Query packing lists for a booking (BOOKING_REFERENCE) or a specific cargo (CARGO_ID), returning per-container lines with the Lot and Product behind each…
 - [Zencargo Accounts and Locations API](https://apis.io/apis/zencargo/zencargo-accounts-locations-api/) — Retrieve account details by UUID and search assignable accounts (customers, suppliers, manufacturers) and their locations to resolve the origin,…
 - [Zencargo Webhooks](https://apis.io/apis/zencargo/zencargo-webhooks/) — Outbound HTTP webhooks. Zencargo POSTs a JSON payload (topic, targetType, targetId) to a customer-registered HTTPS callback URL when events such as…
+- [Zencargo API](https://apis.io/apis/zencargo/zencargo-api/) — Zencargo API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-12); not the provider's own document.
 
 ### Published properties
 
@@ -97,6 +98,12 @@ Model Context Protocol servers that expose the API to agents.
 Postman and Open Collection request collections.
 
 - [Zencargo GraphQL API](https://apis.io/collections/zencargo/open-zencargo/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Zencargo API Rules](https://apis.io/rules/zencargo/zencargo-rules/)
 
 #### Security (2)
 
@@ -129,23 +136,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.zencargo.com/)
 - [Documentation](https://api-docs.zencargo.com/)
+- [Getting started](https://www.zencargo.com/get-started/)
+- [Support](https://help.zencargo.com/en/)
 - [Blog](https://www.zencargo.com/resources/)
+- [Terms of service](https://www.zencargo.com/terms/)
+- [Privacy policy](https://www.zencargo.com/privacy-policy/)
 - [GitHub](https://github.com/zencargo)
 
 ## API Evangelist rating
 
-**Kin Score 23.4** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 23.8** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 65.0 |
-| Contract quality | 35.1 |
+| Contract quality | 40.2 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 28.3** — agent-aware
+**Agent readiness 27.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -170,8 +181,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zencargo/](https://apis.io/providers/zencargo/).
 
